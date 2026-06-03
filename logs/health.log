@@ -1,0 +1,32 @@
+=================================
+Server Health Report - Thu Jun  4 12:35:48 AM IST 2026
+=================================
+
+CPU Usage:
+%Cpu(s):  0.0 us,  1.2 sy,  0.0 ni, 98.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.9Gi        12Gi       322Mi       1.9Gi        13Gi
+Swap:          4.0Gi          0B       4.0Gi
+
+Disk Usage:
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              1.6G  2.4M  1.6G   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv  466G   15G  427G   4% /
+tmpfs                              7.6G  480K  7.6G   1% /dev/shm
+tmpfs                              5.0M  8.0K  5.0M   1% /run/lock
+efivarfs                           182K  125K   53K  71% /sys/firmware/efi/efivars
+/dev/nvme0n1p2                     2.0G  218M  1.6G  12% /boot
+/dev/nvme0n1p1                     1.1G   12M  1.1G   2% /boot/efi
+tmpfs                              1.6G  144K  1.6G   1% /run/user/1000
+
+Top 5 Memory Consuming Processes:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+mysql       1478  1.0  2.4 2377416 395872 ?      Ssl  Jun03   0:30 /usr/sbin/mysqld
+sachin      2470  0.5  2.1 5006652 337036 ?      Ssl  Jun03   0:17 /usr/bin/gnome-shell
+sachin      2884  0.0  0.5 560108 84444 ?        Sl   Jun03   0:00 /usr/bin/Xwayland :0 -rootless -noreset -accessx -core -auth /run/user/1000/.mutter-Xwaylandauth.6I3JQ3 -listenfd 4 -listenfd 5 -displayfd 6 -initfd 7 -byteswappedclients
+sachin      3067  0.0  0.5 1021476 83816 ?       Sl   Jun03   0:00 /usr/libexec/mutter-x11-frames
+sachin      3025  0.0  0.5 793692 80208 ?        Ssl  Jun03   0:00 /usr/libexec/gsd-xsettings
+
+=================================
